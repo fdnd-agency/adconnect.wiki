@@ -15,8 +15,8 @@ Design challenge: ontwerp en ontwikkel de nieuw website van het Overlegplatform 
 [Huisstijlgids](https://github.com/fdnd-agency/overlegplatformads/blob/main/design/overlegplatform-ads-huisstijlgids.pdf) 
 
 ### Content
-[Huidige website](https://www.deassociatedegree.nl/)
-[API endpoint](https://www.deassociatedegree.nl/wp-json)
+[Huidige website](https://www.deassociatedegree.nl/)  
+[API endpoint](https://www.deassociatedegree.nl/wp-json)  
 
 ## Studentenwerk
 
