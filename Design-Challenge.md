@@ -12,7 +12,7 @@ Design challenge: ontwerp en ontwikkel de nieuw website van het Overlegplatform 
 ## Resources
 
 ### Design
-[Design](...) 
+[Huisstijlgids](https://github.com/fdnd-agency/overlegplatformads/blob/main/design/overlegplatform-ads-huisstijlgids.pdf) 
 
 ### Content
 [Huidige website](https://www.deassociatedegree.nl/)
