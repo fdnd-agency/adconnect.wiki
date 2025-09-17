@@ -1,5 +1,5 @@
 # AdConnect
-Opdrachtgever: Overlegplatform AD's
+Opdrachtgever: Overlegplatform Ad's
 
 De website van het Overlegplatform Associate Degrees kent een relatief lange historie. In 20xx werd een eenvoudige Wordpress site ontwikkeld, vooral bedoeld voor het onderling, tussen Ad-coördinatoren van de deelnemende hogescholen, delen van kennis en informatie over Ad’s. Kennis en informatie vooral in de vorm van platte tekst en documenten: verslagen van de platformoverleggen en diverse documenten (pdf’s, PowerPoints).
 
