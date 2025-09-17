@@ -7,7 +7,7 @@ In de loop van de jaren nam de hoeveelheid tekst en documenten gelijkmatig toe e
 
 Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft de website ontstaan. (zie de lijst hieronder). Graag geven wij dit als opdracht in handen van een team Frontend Designers en Ontwerpers (in opleiding).
 
-**Design challenge: ontwerp en ontwikkel de nieuw website van het Overlegplatform AD's**
+**Design challenge: ontwerp en ontwikkel de nieuwe website van het Overlegplatform AD's**
 
 ## Resources
 
