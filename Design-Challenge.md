@@ -1,4 +1,5 @@
-# Overlegplatform AD's
+# ADConnect
+Opdrachtgever: Overlegplatform AD's
 
 De website van het Overlegplatform Associate Degrees kent een relatief lange historie. In 20xx werd een eenvoudige Wordpress site ontwikkeld, vooral bedoeld voor het onderling, tussen Ad-coördinatoren van de deelnemende hogescholen, delen van kennis en informatie over Ad’s. Kennis en informatie vooral in de vorm van platte tekst en documenten: verslagen van de platformoverleggen en diverse documenten (pdf’s, PowerPoints).
 
@@ -6,8 +7,7 @@ In de loop van de jaren nam de hoeveelheid tekst en documenten gelijkmatig toe e
 
 Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft de website ontstaan. (zie de lijst hieronder). Graag geven wij dit als opdracht in handen van een team Frontend Designers en Ontwerpers (in opleiding).
 
-
-Design challenge: ontwerp en ontwikkel de nieuw website van het Overlegplatform AD's
+**Design challenge: ontwerp en ontwikkel de nieuw website van het Overlegplatform AD's**
 
 ## Resources
 
