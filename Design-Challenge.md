@@ -9,6 +9,8 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 
 **Design challenge: ontwerp en ontwikkel de nieuwe website van het Overlegplatform AD's**
 
+[Project board](https://github.com/orgs/fdnd-agency/projects/79)
+
 ## Resources
 
 ### Design
