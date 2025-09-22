@@ -37,12 +37,11 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 
 **Sprint 14: Lose Your Head**  
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| Arman |	[repository](...)  |	[live site](...) |
-| Nayome |	[repository](...)  |	[live site](...) |
-| Amber |	[repository](...)  |	[live site](...) |
+|  |  | 
+| :--------------- | :--------------- |
+| Arman  | 	[repository](https://github.com/fdnd-agency/adconnect)  |
+| Nayome |	[repository](https://github.com/fdnd-agency/adconnect)  |
+| Amber |	[repository](https://github.com/fdnd-agency/adconnect)  |
 
- 
-
+[live site](...)
 
