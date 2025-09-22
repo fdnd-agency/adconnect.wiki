@@ -26,21 +26,22 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+| Yassir |	[repository](...)  |	[live site](...) |
+| Emre |	[repository](...)  |	[live site](...) |
+| Isaac |	[repository](...)  |	[live site](...) |
+| Mohamed |	[repository](...)  |	[live site](...) |
+| Sieuwke |	[repository](...)  |	[live site](...) |
+| Jamie |	[repository](...)  |	[live site](...) |
+| Lynn |	[repository](...)  |	[live site](...) |
+| Bronx |	[repository](...)  |	[live site](...) |
 
 **Sprint 14: Lose Your Head**  
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+| Arman |	[repository](...)  |	[live site](...) |
+| Nayome |	[repository](...)  |	[live site](...) |
+| Amber |	[repository](...)  |	[live site](...) |
 
  
 
