@@ -1,3 +1,6 @@
+Standups met Clarice en Nayome 
+- https://github.com/Nayomekaia/scrum-masters/wiki/Adconnect
+
 ## 04-02-26
 ### Wat heb je gedaan? 
 * Nadia: De workshop van gisteren, issues gemaakt en een issue gedaan van de screenreader. 
