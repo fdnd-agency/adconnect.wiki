@@ -22,3 +22,14 @@
 * Nadia: Alleen het contact met de opdrachtgever. 
 * Wesley: Contact met opdrachtgever en toegang tot de database. 
 * Alex: Contact met opdrachtgever en wat backend kan doen, omdat svelte een full stack framework is. 
+
+## 06-02-26
+### Wat heb je gedaan? 
+* Nadia: Issues, pull request gedaan, feedback geven en contact met de opdrachtgever. 
+* Alex: ci cd pipeline, issues, pull request en feedback gegeven.
+### Wat ga je doen?
+* Nadia: Kijken of ik nog meer issues/user stories kan maken en de code & design review. 
+* Alex: Gesprek met docent AD SD om te kijken of ik alles kan halen en kijken of er issues/user stories gemaakt kan worden. 
+### Waar loop je tegen aan?
+* Nadia: Nu niks alleen dat het lastig is om issues/user stories te maken.
+* Alex: Of ik alles kan halen en de issues/user stories.
