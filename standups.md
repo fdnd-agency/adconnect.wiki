@@ -36,3 +36,4 @@ Standups met Clarice en Nayome
 ### Waar loop je tegen aan?
 * Nadia: Nu niks alleen dat het lastig is om issues/user stories te maken.
 * Alex: Of ik alles kan halen en de issues/user stories.
+ 
