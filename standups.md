@@ -36,4 +36,19 @@ Standups met Clarice en Nayome
 ### Waar loop je tegen aan?
 * Nadia: Nu niks alleen dat het lastig is om issues/user stories te maken.
 * Alex: Of ik alles kan halen en de issues/user stories.
+
+## 10-02-26
+### Wat heb je gedaan? 
+* Nadia: Sprint planning, briefing en debriefing en user story met issues opgelost en pull request gemaakt. 
+* Wesley: Sprint planning, onderzoek gedaan voor adminportaal (security) en directus oplossen voor het adminportaal.
+* Alex: Sprint planning en briefing, issues gemaakt.
+### Wat ga je doen?
+* Nadia: Issues oppakken van de veelgestelde vragen en begin met design adminportaal.
+* Wesley: Issues oppakken voor het adminportaal. 
+* Alex: Issues oppakken voor het adminportaal. 
+### Waar loop je tegen aan?
+* Nadia: Voor het design wat er allemaal op komt. Heb het gevraagd aan teamgenoten en ga ook voorbeelden zoeken. 
+* Wesley: Nee. 
+* Alex: Nee. 
+
  
