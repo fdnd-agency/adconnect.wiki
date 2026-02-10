@@ -21,9 +21,13 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 [Huidige website](https://www.deassociatedegree.nl/)  
 [API endpoint](https://www.deassociatedegree.nl/wp-json)  
 
-## Studentenwerk
+
+### Links
+[repository](https://github.com/fdnd-agency/adconnect)  
+[live site](https://adconnect.dev.fdnd.nl/)
 
 <!--
+## Studentenwerk
 **Sprint 2: The Client**  
 
 |  |  |  | 
@@ -44,6 +48,5 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 * Nayome
 * Amber 
 
-[repository](https://github.com/fdnd-agency/adconnect)  
-[live site](...)
+
 -->
