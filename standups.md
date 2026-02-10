@@ -48,7 +48,7 @@ Standups met Clarice en Nayome
 * Alex: Issues oppakken voor het adminportaal. 
 ### Waar loop je tegen aan?
 * Nadia: Voor het design wat er allemaal op komt. Heb het gevraagd aan teamgenoten en ga ook voorbeelden zoeken. 
-* Wesley: Nee. 
-* Alex: Nee. 
+* Wesley: Loop nu nergens tegen aan. 
+* Alex: Loop nu nergens tegen aan. 
 
  
