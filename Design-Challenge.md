@@ -23,6 +23,7 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 
 ## Studentenwerk
 
+<!--
 **Sprint 2: The Client**  
 
 |  |  |  | 
@@ -36,7 +37,8 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 | Lynn |	[repository](...)  |	[live site](...) |
 | Bronx |	[repository](...)  |	[live site](...) |
 
-**Sprint 14: Lose Your Head**  
+
+**Sprint 18: Lose Your Head**  
 
 * Arman
 * Nayome
@@ -44,4 +46,4 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 
 [repository](https://github.com/fdnd-agency/adconnect)  
 [live site](...)
-
+-->
