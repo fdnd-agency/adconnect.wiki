@@ -51,4 +51,15 @@ Standups met Clarice en Nayome
 * Wesley: Loop nu nergens tegen aan. 
 * Alex: Loop nu nergens tegen aan. 
 
+## 11-02-26
+Alex voelt zich niet lekker en is thuis. 
+### Wat heb je gedaan? 
+* Nadia: Gekeken naar andere plek veelgestelde vragen en designs gemaakt. 
+* Wesley: Onderzoek gedaan admin portaal en security, gewerkt met directus. Directus moet afgeschermd worden zodat de opdrachtgever niet bij andere projecten kan komen. 
+### Wat ga je doen?
+* Nadia: Verder met veelgestelde vragen in code en feedback vragen over design. als ik tijd over heb beginnen aan het design van het admin portaal. 
+* Wesley: Verder met database werken en admin.  
+### Waar loop je tegen aan?
+* Nadia: Loop nergens tegen aan. 
+* Wesley: Geen users aan maken database.
  
