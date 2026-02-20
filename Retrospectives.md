@@ -1,6 +1,6 @@
 # Retrospective sprint 1
 
-In de retrospective voor sprint 1 hebben we de volgende retrokits gebruikt van retromat: https://teams.microsoft.com/l/message/19:05287d54-b112-4d15-b388-f7c43ae1743e_176a180b-2584-498c-a304-d1a10a34f95f@unq.gbl.spaces/1771577776496?context=%7B%22contextType%22%3A%22chat%22%7D
+In de retrospective voor sprint 1 hebben we de volgende retrokits gebruikt van retromat: https://retromat.org/en/?id=18-121-55-72-23
  
 <img width="623" height="413" alt="image" src="https://github.com/user-attachments/assets/7abbfd18-af90-425e-ba8c-42c44f97fa09" />
 
