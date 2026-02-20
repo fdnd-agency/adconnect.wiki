@@ -6,7 +6,7 @@ In de retrospective voor sprint 1 hebben we de volgende retrokits gebruikt van r
 
 <img width="1254" height="634" alt="image" src="https://github.com/user-attachments/assets/91e0e241-98b1-4508-ad76-14ad619d4d20" />
 
-<img width="1801" height="323" alt="image" src="https://github.com/user-attachments/assets/c5934283-d38c-456f-8405-95c405883332" />
+<img width="1801" height="270" alt="image" src="https://github.com/user-attachments/assets/c5934283-d38c-456f-8405-95c405883332" />
 
 <img width="1112" height="516" alt="image" src="https://github.com/user-attachments/assets/d2e5adc0-6bdb-4597-ac21-d508c1c13c56" />
 
