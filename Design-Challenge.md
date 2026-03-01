@@ -43,6 +43,7 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 | :----- | :----- | :----- | :----- | :----- |
 | Naam | [Repo sprint 2] | [Repo sprint 3] | [Repo sprint 4] | [Repo sprint 5] |
 
+
 Sprint 2: The Client
 
 |  |  |  | 
