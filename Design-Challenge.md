@@ -34,7 +34,7 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 [Repository](https://github.com/fdnd-agency/adconnect)  
 [Dev site](https://adconnect.dev.fdnd.nl/)
 
-<!--
+
 ## Studentenwerk
 **Sprint 2: The Client**  
 
@@ -55,4 +55,4 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 * Arman
 * Nayome
 * Amber 
--->
+
