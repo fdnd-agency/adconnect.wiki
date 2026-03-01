@@ -10,7 +10,7 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 **Design challenge: ontwerp en ontwikkel de nieuwe website van het Overlegplatform AD's**
 
 [Briefing](https://github.com/fdnd-agency/adconnect/wiki/Briefing)  
-[Project board](https://github.com/orgs/fdnd-agency/projects/79)
+[Project board (jaar 2)](https://github.com/orgs/fdnd-agency/projects/79)
 
 ## Resources
 
@@ -19,8 +19,17 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 
 ### Content
 [Huidige website](https://www.deassociatedegree.nl/)  
-[API endpoint](https://www.deassociatedegree.nl/wp-json)  
+[Huidige website API endpoint](https://www.deassociatedegree.nl/wp-json)  
 
+**Directus API endpoints**
+https://fdnd-agency.directus.app/admin/content/adconnect_news  
+https://fdnd-agency.directus.app/items/adconnect_documents  
+https://fdnd-agency.directus.app/items/adconnect_events  
+https://fdnd-agency.directus.app/items/adconnect_news  
+https://fdnd-agency.directus.app/items/adconnect_nominations   
+https://fdnd-agency.directus.app/items/adconnect_themes  
+https://fdnd-agency.directus.app/items/adconnect_categories  
+https://fdnd-agency.directus.app/items/adconnect_contact  
 
 ### Links
 [repository](https://github.com/fdnd-agency/adconnect)  
@@ -47,6 +56,4 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 * Arman
 * Nayome
 * Amber 
-
-
 -->
