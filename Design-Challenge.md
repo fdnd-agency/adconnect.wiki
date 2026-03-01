@@ -21,7 +21,7 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 [Huidige website](https://www.deassociatedegree.nl/)  
 [Huidige website API endpoint](https://www.deassociatedegree.nl/wp-json)  
 
-**Directus API endpoints**
+**Directus API endpoints**  
 https://fdnd-agency.directus.app/admin/content/adconnect_news  
 https://fdnd-agency.directus.app/items/adconnect_documents  
 https://fdnd-agency.directus.app/items/adconnect_events  
