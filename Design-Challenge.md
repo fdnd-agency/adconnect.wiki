@@ -36,7 +36,14 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 
 
 ## Studentenwerk
-**Sprint 2: The Client**  
+
+**Semester 1 - The Static Web**  
+
+| Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
+| :----- | :----- | :----- | :----- | :----- |
+| Naam | [Repo sprint 2] | [Repo sprint 3] | [Repo sprint 4] | [Repo sprint 5] |
+
+Sprint 2: The Client
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
@@ -50,7 +57,12 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 | Bronx |	[repository](...)  |	[live site](...) |
 
 
-**Sprint 18: Lose Your Head**  
+
+
+**Semester 3 - Workflow, Tooling & Frameworks**  
+
+
+Sprint 18: Lose Your Head
 
 * Arman
 * Nayome
