@@ -41,23 +41,14 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 
 | Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
 | :----- | :----- | :----- | :----- | :----- |
-| Naam | [Repo sprint 2] | [Repo sprint 3] | [Repo sprint 4] | [Repo sprint 5] |
-
-
-Sprint 2: The Client
-
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| Yassir |	[repository](...)  |	[live site](...) |
-| Emre |	[repository](...)  |	[live site](...) |
-| Isaac |	[repository](...)  |	[live site](...) |
-| Mohamed |	[repository](...)  |	[live site](...) |
-| Sieuwke |	[repository](...)  |	[live site](...) |
-| Jamie |	[repository](...)  |	[live site](...) |
-| Lynn |	[repository](...)  |	[live site](...) |
-| Bronx |	[repository](...)  |	[live site](...) |
-
-
+| Yassir | [Sprint 2](https://github.com/Yassir713/the-client-website) | [Sprint 3](https://github.com/Yassir713/all-human-accessible-website) | [Sprint 4](https://github.com/Yassir713/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/Yassir713/fix-the-flow-interactive-website) |
+| Emre | [Sprint 2](https://github.com/EmreBahar0912/the-client-website) | [Sprint 3](https://github.com/EmreBahar0912/all-human-accessible-website) | [Sprint 4](https://github.com/EmreBahar0912/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/EmreBahar0912/fix-the-flow-interactive-website) |
+| Isaac | [Sprint 2](https://github.com/IsaacEswa/the-client-website) | [Sprint 3](https://github.com/IsaacEswa/all-human-accessible-website) | [Sprint 4](https://github.com/IsaacEswa/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/IsaacEswa/fix-the-flow-interactive-website) |
+| Mohamed | [Sprint 2](https://github.com/mohamedelib/the-client-website) | [Sprint 3](https://github.com/mohamedelib/all-human-accessible-website) | [Sprint 4](https://github.com/mohamedelib/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/mohamedelib/fix-the-flow-interactive-website) |
+| Sieuwke | [Sprint 2](https://github.com/SieuwkeSheta/the-client-website) | [Sprint 3](https://github.com/SieuwkeSheta/all-human-accessible-website) | [Sprint 4](https://github.com/SieuwkeSheta/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/SieuwkeSheta/fix-the-flow-interactive-website) |
+| Jamie | [Sprint 2](https://github.com/JamieVos991/the-client-website) | [Sprint 3](https://github.com/JamieVos991/all-human-accessible-website) | [Sprint 4](https://github.com/JamieVos991/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/JamieVos991/fix-the-flow-interactive-website) |
+| Lynn | [Sprint 2](https://github.com/lynnvdbo/the-client-website) | [Sprint 3](https://github.com/lynnvdbo/all-human-accessible-website) | [Sprint 4](https://github.com/lynnvdbo/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/lynnvdbo/fix-the-flow-interactive-website) |
+| Bronx | [Sprint 2](https://github.com/bronxpostma13/Sprint-2---the-client-website) | [Sprint 3](https://github.com/bronxpostma13/wcag-audit) | [Sprint 4](https://github.com/bronxpostma13/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/bronxpostma13/fix-the-flow-interactive-website) |
 
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
