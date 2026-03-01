@@ -31,7 +31,7 @@ https://fdnd-agency.directus.app/items/adconnect_categories
 https://fdnd-agency.directus.app/items/adconnect_contact  
 
 ### Release candidate
-[repository](https://github.com/fdnd-agency/adconnect)  
+[Repository](https://github.com/fdnd-agency/adconnect)  
 [Dev site](https://adconnect.dev.fdnd.nl/)
 
 <!--
