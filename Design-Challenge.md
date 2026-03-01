@@ -33,7 +33,7 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 
 ### Links
 [repository](https://github.com/fdnd-agency/adconnect)  
-[live site](https://adconnect.dev.fdnd.nl/)
+[Dev site (jaar 2)](https://adconnect.dev.fdnd.nl/)
 
 <!--
 ## Studentenwerk
