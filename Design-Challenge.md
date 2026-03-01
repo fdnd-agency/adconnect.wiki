@@ -31,9 +31,9 @@ https://fdnd-agency.directus.app/items/adconnect_themes
 https://fdnd-agency.directus.app/items/adconnect_categories  
 https://fdnd-agency.directus.app/items/adconnect_contact  
 
-### Links
+### Release candidate
 [repository](https://github.com/fdnd-agency/adconnect)  
-[Dev site (jaar 2)](https://adconnect.dev.fdnd.nl/)
+[Dev site](https://adconnect.dev.fdnd.nl/)
 
 <!--
 ## Studentenwerk
