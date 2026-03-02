@@ -66,7 +66,7 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 | :----- | :----- | :----- | :----- | :----- |
 | Tjeerd | ... | ... | ... | ... |
 | Rowan | ... | ... | ... | ... |
-| Mohamed ... | ... | ... | ... |
+| Mohamed | ... | ... | ... | ... |
 | Chama | ... | ... | ... | ... |
 | Jasin | ... | ... | ... | ... |
 
