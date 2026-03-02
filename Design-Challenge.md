@@ -60,6 +60,16 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 | Lynn | [Sprint 2](https://github.com/lynnvdbo/the-client-website) | [Sprint 3](https://github.com/lynnvdbo/all-human-accessible-website) | [Sprint 4](https://github.com/lynnvdbo/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/lynnvdbo/fix-the-flow-interactive-website) |
 | Bronx | [Sprint 2](https://github.com/bronxpostma13/Sprint-2---the-client-website) | [Sprint 3](https://github.com/bronxpostma13/wcag-audit) | [Sprint 4](https://github.com/bronxpostma13/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/bronxpostma13/fix-the-flow-interactive-website) |
 
+**Semester 2 - Data-Driven Web**
+
+| Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
+| :----- | :----- | :----- | :----- | :----- |
+| Tjeerd | ... | ... | ... | ... |
+| Rowan | ... | ... | ... | ... |
+| Mohamed ... | ... | ... | ... |
+| Chama | ... | ... | ... | ... |
+| Jasin | ... | ... | ... | ... |
+
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
 
