@@ -11,6 +11,16 @@ Bij het overlegplatform zijn er nieuwe en aanvullende behoeften voor wat betreft
 
 [Project board (jaar 2)](https://github.com/orgs/fdnd-agency/projects/79)
 
+
+## Epics semester 2
+
+### Contactformulier
+Ontwerp en ontwikkel een contactformulier waarmee bezoekers berichten kunnen versturen. Het formulier moet data posten naar de Directus API en duidelijke feedback geven bij succesvol verzenden of bij fouten.
+
+### Adminpanel
+Ontwerp en ontwikkel een admin panel waarmee beheerders zelf content aan de website kunnen toevoegen, bewerken en beheren.
+
+
 ## Resources
 
 ### Design
