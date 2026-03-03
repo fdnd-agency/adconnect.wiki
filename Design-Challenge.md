@@ -30,7 +30,7 @@ Ontwerp en ontwikkel een admin panel waarmee beheerders zelf content aan de webs
 [Huidige website](https://www.deassociatedegree.nl/)  
 [Huidige website API endpoint](https://www.deassociatedegree.nl/wp-json)  
 
-**Directus API endpoints**  
+#### Directus API endpoints**  
 https://fdnd-agency.directus.app/items/adconnect_documents  
 https://fdnd-agency.directus.app/items/adconnect_events  
 https://fdnd-agency.directus.app/items/adconnect_news  
