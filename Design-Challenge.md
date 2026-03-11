@@ -68,6 +68,8 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 | Mohamed | ... | ... | ... | ... |
 | Chama | ... | ... | ... | ... |
 | Jasin | ... | ... | ... | ... |
+| Jadon | ... | ... | ... | ... |
+| Ké | ... | ... | ... | ... |
 
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
