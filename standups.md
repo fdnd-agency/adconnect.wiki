@@ -8,6 +8,16 @@ Standups met Clarice en Nayome
 * [06-02-26](#06-02-26)
 * [10-02-26](#10-02-26)
 * [11-02-26](#11-02-26)
+* [18-02-26](#18-02-26)
+* [19-02-26](#19-02-26)
+* [20-02-26](#20-02-26)
+* [02-03-26](#02-03-26)
+* [03-03-26](#03-03-26)
+* [04-03-26](#04-03-26)
+* [05-03-26](#05-03-26)
+* [09-03-26](#09-03-26)
+* [10-03-26](#10-03-26)
+* [11-03-26](#11-03-26)
 * [12-03-26](#12-03-26)
 * [13-03-26](#13-03-26)
 
@@ -73,6 +83,116 @@ Alex voelt zich niet lekker en is thuis.
 ### Waar loop je tegen aan?
 * Nadia: Loop nergens tegen aan. 
 * Wesley: Geen users aan maken database.
+
+## 18-02-26 
+### Wat heb je gedaan? 
+* Nadia:  breakdown schets en klein begin aan deskboard pagina.
+* Alex: begonnen login pagina bouwen en responsive maken. 
+### Wat ga je doen?
+* Nadia: vandaag verder mee en met joost hulp vragen voor acces directus.
+* Alex: ga er vandaag verder mee.
+### Waar loop je tegen aan?
+* Nadia: Nergens. 
+* Alex: Jammer dat Wesley weg is.
+
+## 19-02-26 
+### Wat heb je gedaan? 
+* Nadia: Gewerkt aan het dashboard.
+* Alex: cashen van user data. Oplossen bug.
+### Wat ga je doen?
+* Nadia: Sprint review, feedback van klant doornemen, nieuwe user stories maken, herkansing.
+* Alex: Sprint review, sprint-planning opstellen.
+### Waar loop je tegen aan?
+* Nadia: Nergens. 
+* Alex: Jammer dat Wesley weg is.
+
+## 20-02-26 
+### Wat heb je gedaan? 
+* Nadia: dashboard afgerond, en pull request gemerged. Sprint review, design laten zien. Klant tevreden over de klant. Herkansing an gewerkt
+* Alex: Sprint review, alle merge requests doorgevoerd. Is links problemen opgelost.
+### Wat ga je doen?
+* Nadia: Retro.
+* Alex: Issues aanmaken voor komende sprints. Retro.
+### Waar loop je tegen aan?
+* Nadia: Nergens. 
+* Alex: Jammer dat Wesley weg is.
+
+## 02-03-26
+### Wat heb je gedaan? 
+* Alex: Sprintplanning.
+* Wesley: Sprintplanning, project board bekeken aangezien ik weer ben aangesloten. 
+### Wat ga je doen?
+* Alex: Werken aan de contentservice.
+* Wesley: Verder kijken naar de sprintplanning en het admin dashboard fixen.  
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Loop nergens tegen aan.
+
+## 03-03-26
+### Wat heb je gedaan? 
+* Alex: Issues uitgeschreven en de contentservice gemaakt.
+* Wesley: Gewerkt aan het admin dashboard en het bekijken van het projectboard/wiki. 
+### Wat ga je doen?
+* Alex: Werken aan de pagina's om documenten toe te voegen en te bekijken.
+* Wesley: Zelftudie naar HTML/CSS en aanmaken issues.  
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Loop nergens tegen aan.
+
+## 04-03-26
+### Wat heb je gedaan? 
+* Alex: Merge req openstaan, nog verder gerefactord en gefixed.
+* Wesley: Zelfstudie in CSS, gekeken naar merche req van Alex. Gewerkt aan pagina om CSS te herschrijven. 
+### Wat ga je doen?
+* Alex: Begin gemaakt aan pagina met alle admin overzicht.
+* Wesley: Verder aan Admin portaal.  
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Probeer zo min mogelijk ai te gebruiken bij CSS/HTML.
+
+## 05-03-26
+### Wat heb je gedaan? 
+* Alex: Documenten pagina gewerkt heb ik uitgewerkt, vandaag oplossingen zoals loading etc.
+* Wesley: Admin dashboard gefixed, iconen, mascotte, etc feature en userstory klaar.
+### Wat ga je doen?
+* Alex: Verder werken ann documenten pagina.
+* Wesley: kijken wat er gedaan moet worden en userstory en features maken en oppakken en begin te maken aan een nieuwe taak.  
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Loop nergens tegen aan.
+
+## 09-03-26
+### Wat heb je gedaan? 
+* Alex: Overzicht pagina af van documenten, nu de overige pagina's maken.
+* Wesley: Issue en features gemaakt voor het documenten aanmaak pagina, Post gemaakt voor de contentService. 
+### Wat ga je doen?
+* Alex: Verder werken aan de overige overzicht pagina's.
+* Wesley: Beginnen met het maken van de designs, voor het documenten scherm.  
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Loop nergens tegen aan.
+
+## 10-03-26
+### Wat heb je gedaan? 
+* Alex: Verder gewerkt aan de overige overzicht pagina's.
+* Wesley: Design gemaakt voor de documeten pagina en daar feedback op gevraagd.
+### Wat ga je doen
+* Alex: Andere content pagina's pushen en zorgen dat alles klaar staat voor sprint review.
+* Wesley: Zorgen dat alles gereed is voor de sprint review en zelfstandig werken aan mijn POP.  
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Loop nergens tegen aan.
+
+## 11-03-26
+### Wat heb je gedaan? 
+* Alex: Alles af gemaakt voor de sprint review gedaan en vervolgens daar een planning/overzicht van gemaakt.
+* Wesley: Documenten pagina design afgemaakt voor de sprint review gedaan en vervolgens daar een planning/overzicht van gemaakt.
+### Wat ga je doen
+* Alex: Werken aan issues en de sprintplanning voor volgende sprint.
+* Wesley: Werken aan issues en de sprintplanning voor volgende sprint. 
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Loop nergens tegen aan.
 
 ## 12-03-26
 ### Wat heb je gedaan? 
