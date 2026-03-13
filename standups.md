@@ -8,6 +8,9 @@ Standups met Clarice en Nayome
 * [06-02-26](#06-02-26)
 * [10-02-26](#10-02-26)
 * [11-02-26](#11-02-26)
+* [12-03-26](#12-03-26)
+* [13-03-26](#13-03-26)
+
 
 ## 04-02-26
 ### Wat heb je gedaan? 
@@ -70,4 +73,27 @@ Alex voelt zich niet lekker en is thuis.
 ### Waar loop je tegen aan?
 * Nadia: Loop nergens tegen aan. 
 * Wesley: Geen users aan maken database.
+
+## 12-03-26
+### Wat heb je gedaan? 
+* Alex: Sprint review met de opdrachtgever en sprintplanning gemaakt en gebrainstormed over nieuwe features.
+* Wesley: Sprint review met de opdrachtgever en sprintplanning gemaakt en gebrainstormed over nieuwe features. 
+### Wat ga je doen?
+* Alex: Brainstormen over het maken van de concept pagina.
+* Wesley: Werken aan de project documentatie en verder werken aan mijn persoonlijke logboek.  
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Loop nergens tegen aan.
+
+
+## 13-03-26
+### Wat heb je gedaan? 
+* Alex: Gebrainstormed over nieuwe featureset voor de opdrachtgever.
+* Wesley: Gewerkt aan mijn persoonlijke logboek en documentatie bijgehouden voor het project. 
+### Wat ga je doen?
+* Alex: Issue uit schrijven over de concept pagina en daar verder onderzoek naar doen (Voel me ziek dus werk thuis vandaag).
+* Wesley: Aanvullen van overige issues, de wiki bijwerken en verder aan mijn persoonlijke logboek.  
+### Waar loop je tegen aan?
+* Alex: Voel me niet lekker. 
+* Wesley: Loop nergens tegen aan.
  
