@@ -22,6 +22,8 @@ De actiepunten die wij uit deze retrospective hebben gehaald zijn als volgt:
 
 # Retrospective sprint 2
 
+De notes bovenaan zijn van Wesley van Geemen, de notes onderaan zijn van Alex Louwe.
+
 <img width="489" height="725" alt="afbeelding" src="https://github.com/user-attachments/assets/5e6e7b91-58fc-4f7b-ba56-4817c1890ac3" />
 
 <img width="491" height="725" alt="afbeelding" src="https://github.com/user-attachments/assets/389b3839-51e9-4480-b6c7-c622cc815362" />
