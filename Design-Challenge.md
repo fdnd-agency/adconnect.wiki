@@ -35,6 +35,7 @@ https://fdnd-agency.directus.app/items/adconnect_documents
 https://fdnd-agency.directus.app/items/adconnect_events  
 https://fdnd-agency.directus.app/items/adconnect_news  
 https://fdnd-agency.directus.app/items/adconnect_nominations   
+https://fdnd-agency.directus.app/items/adconnect_nominations_comments   
 https://fdnd-agency.directus.app/items/adconnect_themes  
 https://fdnd-agency.directus.app/items/adconnect_categories  
 https://fdnd-agency.directus.app/items/adconnect_contact  
