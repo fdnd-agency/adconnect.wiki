@@ -20,6 +20,7 @@ Standups met Clarice en Nayome
 * [11-03-26](#11-03-26)
 * [12-03-26](#12-03-26)
 * [13-03-26](#13-03-26)
+* [16-03-26](#16-03-26)
 
 
 ## 04-02-26
@@ -215,5 +216,16 @@ Alex voelt zich niet lekker en is thuis.
 * Wesley: Aanvullen van overige issues, de wiki bijwerken en verder aan mijn persoonlijke logboek.  
 ### Waar loop je tegen aan?
 * Alex: Voel me niet lekker. 
+* Wesley: Loop nergens tegen aan.
+
+## 16-03-26
+### Wat heb je gedaan? 
+* Alex: Sprintplanning, Retro en onderzoek naar hoe we het beste een preview kunnen implementeren. 
+* Wesley: Sprintplanning, Retro en bewerken van de wiki
+### Wat ga je doen?
+* Alex: Werken aan de eerste issues voor het maken van de preview feature.
+* Wesley: Werken aan de eerste issues voor het maken van het documenten formulier.  
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
 * Wesley: Loop nergens tegen aan.
  
