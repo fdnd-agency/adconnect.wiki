@@ -19,3 +19,16 @@ De actiepunten die wij uit deze retrospective hebben gehaald zijn als volgt:
 3. Diepgaandere code reviews (wanneer toepasbaar).
 4. Eerst feedback vragen op design voor we het implementeren.
 5. Code (met name componenten) verder opschonen.
+
+# Retrospective sprint 2
+
+<img width="489" height="725" alt="afbeelding" src="https://github.com/user-attachments/assets/5e6e7b91-58fc-4f7b-ba56-4817c1890ac3" />
+
+<img width="491" height="725" alt="afbeelding" src="https://github.com/user-attachments/assets/389b3839-51e9-4480-b6c7-c622cc815362" />
+
+<img width="490" height="728" alt="afbeelding" src="https://github.com/user-attachments/assets/0853aaf6-42a5-4a3e-972a-d66a824fd3ec" />
+
+<img width="497" height="728" alt="afbeelding" src="https://github.com/user-attachments/assets/3df61d2e-11db-4738-b57e-390363d2e77a" />
+
+<img width="173" height="137" alt="afbeelding" src="https://github.com/user-attachments/assets/7dc33abf-a6b6-43dc-9535-7b24b58bea77" />
+
