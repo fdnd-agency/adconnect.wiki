@@ -64,13 +64,14 @@ https://fdnd-agency.directus.app/items/adconnect_contact
 
 | Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
 | :----- | :----- | :----- | :----- | :----- |
-| Tjeerd | ... | ... | ... | ... |
-| Rowan | ... | ... | ... | ... |
-| Mohamed | ... | ... | ... | ... |
-| Chama | ... | ... | ... | ... |
-| Jasin | ... | ... | ... | ... |
-| Jadon | ... | ... | ... | ... |
-| Ké | ... | ... | ... | ... |
+| Tjeerd | [Sprint 8](https://github.com/Tjeerd-JW/server-side-rendering-server-side-website) | ... | ... | ... |
+| Rowan | [Sprint 8](https://github.com/scar055/server-side-rendering-server-side-website) | ... | ... | ... |
+| Mohamed | [Sprint 8](https://github.com/Ikkezwam/server-side-rendering-server-side-website) | ... | ... | ... |
+| Chama | [Sprint 8](https://github.com/Chewsy/server-side-rendering-server-side-website) | ... | ... | ... |
+| Jasin | [Sprint 8](https://github.com/JasinAhmed/server-side-rendering-server-side-website) | ... | ... | ... |
+| Jadon | [Sprint 8](https://github.com/Jadonfdnd/server-side-rendering-server-side-website) | ... | ... | ... |
+| Ké | [Sprint 8](https://github.com/KeBiemen/server-side-rendering-server-side-website) | ... | ... | ... |
+
 
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
