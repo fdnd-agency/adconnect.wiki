@@ -21,6 +21,8 @@ Standups met Clarice en Nayome
 * [12-03-26](#12-03-26)
 * [13-03-26](#13-03-26)
 * [16-03-26](#16-03-26)
+* [17-03-26](#17-03-26)
+* [18-03-26](#18-03-26)
 
 
 ## 04-02-26
@@ -228,4 +230,33 @@ Alex voelt zich niet lekker en is thuis.
 ### Waar loop je tegen aan?
 * Alex: Loop nergens tegen aan. 
 * Wesley: Loop nergens tegen aan.
+
+## 17-03-26
+### Wat heb je gedaan? 
+* Alex: Verder onderzoek en eerste refactor issues opgepakt voor de preview pagina en nieuwe teamlid ingelijfd. 
+* Wesley: Eerste issues van document formulier opgepakt en nieuwe teamlid ingelijfd.
+* Keano: Kennis gemaakt met het project als geheel.
+### Wat ga je doen?
+* Alex: Verder werken aan de preview functionaliteit.
+* Wesley: verder werken aan het documenten formulier.  
+* Keano: Sveltekit tutorial volgen.
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Loop nergens tegen aan.
+* Keano: Loop nergens tegen aan.
+
+
+## 18-03-26
+### Wat heb je gedaan? 
+* Alex: Gewerkt aan admin routes, niet heel ver gekomen. 
+* Wesley: Gewerkt aan issue #282, deze is grotendeels af.
+* Keano: Sveltekit tutorial gevolgd.
+### Wat ga je doen?
+* Alex: Verder werken aan de preview functionaliteit en verder onderzoek naar prioriteiten binnen de sprint.
+* Wesley: Testen schrijven voor issue #282 en verder bespreken met het team of er nog wat aan verbeterd kan worden, vervolgens onderzoek doen naar verdere prioriteiten binnen deze sprint.  
+* Keano: Sveltekit tutorial verder volgen.
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Kijken naar problemen omtrent het verwijderen van files die aan meerdere contenttypes gelinkt zijn.
+* Keano: Loop nergens tegen aan.
  
