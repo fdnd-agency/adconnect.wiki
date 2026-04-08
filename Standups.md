@@ -23,7 +23,10 @@ Standups met Clarice en Nayome
 * [16-03-26](#16-03-26)
 * [17-03-26](#17-03-26)
 * [18-03-26](#18-03-26)
-
+* [19-03-26](#19-03-26)
+* [01-04-26](#01-04-26)
+* [02-04-26](#02-04-26)
+* [08-04-26](#08-04-26)
 
 ## 04-02-26
 ### Wat heb je gedaan? 
@@ -245,7 +248,6 @@ Alex voelt zich niet lekker en is thuis.
 * Wesley: Loop nergens tegen aan.
 * Keano: Loop nergens tegen aan.
 
-
 ## 18-03-26
 ### Wat heb je gedaan? 
 * Alex: Gewerkt aan admin routes, niet heel ver gekomen. 
@@ -259,4 +261,63 @@ Alex voelt zich niet lekker en is thuis.
 * Alex: Loop nergens tegen aan. 
 * Wesley: Kijken naar problemen omtrent het verwijderen van files die aan meerdere contenttypes gelinkt zijn.
 * Keano: Loop nergens tegen aan.
+
+## 19-03-26
+### Wat heb je gedaan? 
+* Alex: Route's voor draft paginas afmaken. 
+* Wesley: -
+* Keano: -
+### Wat ga je doen?
+* Alex: Knopjes voor preview erbij komen admin portaal en moet keuzes maken over issues drafts wat er nodig is dit gaan we met de opdrachtgevers vandaag mail sturen om dat te verduidelijken.
+* Wesley: -  
+* Keano: -
+### Waar loop je tegen aan?
+* Alex: Onduidelijk, welke content een draft moet hebben. 
+* Wesley: -
+* Keano: -
+
+## 01-04-26
+### Wat heb je gedaan? 
+* Alex: Issues opstellen voor nominaties en samenwerkingen pagina's. 
+* Wesley: -
+* Keano: Werken aan mijn eigen opleiding.
+### Wat ga je doen?
+* Alex: Onderzoek doen naar alternatieven voor het hosten van videocontent.
+* Wesley: - 
+* Keano: Eerste issues oppakken in overleg met het team.
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Ziek.
+* Keano: Loop nergens tegen aan.
+
+
+## 02-04-26
+### Wat heb je gedaan? 
+* Alex: Sprint planning en gekeken naar wat Keano kan oppakken. 
+* Wesley: Gekeken naar sprint bord/planning en naar merge requests van Alex.
+* Keano: -
+### Wat ga je doen?
+* Alex: Onderzoek doen naar alternatieven voor het hosten van videocontent.
+* Wesley: Werken aan de overige contenttype formulieren.
+* Keano: -
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan. 
+* Wesley: Ziek.
+* Keano: -
+
+## 08-04-26
+### Wat heb je gedaan? 
+* Alex: -
+* Wesley: De formulieren van de overige contenttypes: FAQ, thema's en nieuwsartikelen afgemaakt
+* Keano: Via Joost de opdracht gekregen over het bestuderen van Directus feature: Visual editing
+### Wat ga je doen?
+* Alex: -
+* Wesley: Werken aan de overige contenttype formulieren en later de sprint review houden.
+* Keano: Ik ga verder met dat onderzoek.
+### Waar loop je tegen aan?
+* Alex: -
+* Wesley: Loop nergens tegen aan.
+* Keano: Loop nergens tegen aan.
+
+
  
