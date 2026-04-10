@@ -27,6 +27,8 @@ Standups met Clarice en Nayome
 * [01-04-26](#01-04-26)
 * [02-04-26](#02-04-26)
 * [08-04-26](#08-04-26)
+* [09-04-26](#09-04-26)
+* [10-04-26](#10-04-26)
 
 ## 04-02-26
 ### Wat heb je gedaan? 
@@ -318,6 +320,34 @@ Alex voelt zich niet lekker en is thuis.
 * Alex: -
 * Wesley: Loop nergens tegen aan.
 * Keano: Loop nergens tegen aan.
+
+## 09-04-26
+### Wat heb je gedaan? 
+* Alex: Sprint review, en onderzoeksrapport gepresenteerd en samenvatting gemaakt en gemailed.
+* Wesley: Sprint review en de laatste kleine bugs fixen van de overige contentformulieren.
+* Keano: Veder met johan samenwerken feature , bug fixen account maken.
+### Wat ga je doen?
+* Alex: Sprintplanning, welke issues volgende sprint oppakken en issues uitschijven.
+* Wesley: Sprintplanning en issues uitschrijven.
+* Keano: Kijken welke issues ik kan oppakken zonder toegang tot directus.
+### Waar loop je tegen aan?
+* Alex: Keano is met iets anders bezig wat effect heeft op het hele project en op dit moment ook afhankelijk van de klant.
+* Wesley: Loop nergens tegen aan.
+* Keano: toegang krijgen directus en account aanmaken.
+
+## 10-04-26
+### Wat heb je gedaan? 
+* Alex: User stories issue gemaakt en testen geschreven voor oudere issues.
+* Wesley: -
+* Keano: Verder gekeken naar directus, locaal downloaden krijgt errors, eraf gehaald.
+### Wat ga je doen?
+* Alex: Retro en sprintplanning.
+* Wesley: -
+* Keano: Andere manier proberen te vinden binnen directus want geen account en retrospect.
+### Waar loop je tegen aan?
+* Alex: Loop nergens tegen aan.
+* Wesley: -
+* Keano: Geen account directus.
 
 
  
